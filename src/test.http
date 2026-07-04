@@ -1,0 +1,29 @@
+### 1. Voir tous les produits (public)
+GET http://localhost:8080/api/produits
+
+###
+
+### 2. Inscription d'un agriculteur
+POST http://localhost:8080/api/auth/inscription
+Content-Type: application/json
+
+{
+  "nom": "Kamga",
+  "prenom": "Eric",
+  "email": "eric@farm.com",
+  "motDePasse": "secret123",
+  "telephone": "699000010",
+  "adresse": "Dschang",
+  "role": "AGRICULTEUR"
+}
+
+###
+
+### 3. Connexion
+POST http://localhost:8080/api/auth/connexion
+Content-Type: application/json
+
+{
+  "email": "eric@farm.com",
+  "motDePasse": "secret123"
+}
